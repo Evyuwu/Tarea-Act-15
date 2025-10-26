@@ -1,0 +1,41 @@
+/* Cuerpo y texto */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e1e1a1;
+    display: flex; 
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.caja {
+    width: 300px; 
+    text-align: center;
+    padding: 20px; 
+    margin: 10px 0; /* Margin base (vertical) */
+    color: white; /* Color de texto base */
+}
+
+/* Caja 1 */
+.uno {
+    background-color: #1b94d4;
+    padding: 30px 10px; 
+    border: 10px dashed #016089;
+    margin: 50px; /* Margen externo (solo abajo) */
+}
+
+/* Caja 2 */
+.dos {
+    background-color: #ffff02; 
+    padding: 30px 10px; 
+    border: 10px dashed #897e06;
+    margin: 50px auto; /* Margen (50px arriba/abajo, auto para centrar horizontalmente) */
+}
+
+/* Caja 3 */
+.tres {
+    background-color: #c61dfa; 
+    padding: 30px 10px;
+    border: 10px dashed #60025a;
+    margin-top: 50px;
+}
